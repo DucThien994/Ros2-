@@ -1,0 +1,26 @@
+[0.008s] Invoking command in '/home/harry/PRMS/amr_workspace/build/amr_sim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/harry/PRMS/amr_workspace/build/amr_sim -- -j16 -l16
+[0.045s] Invoked command in '/home/harry/PRMS/amr_workspace/build/amr_sim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/harry/PRMS/amr_workspace/build/amr_sim -- -j16 -l16
+[0.054s] Invoking command in '/home/harry/PRMS/amr_workspace/build/amr_sim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/harry/PRMS/amr_workspace/build/amr_sim
+[0.058s] -- Install configuration: ""
+[0.058s] -- Execute custom install script
+[0.059s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/urdf/inertial_macros.xacro
+[0.059s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/urdf/robot.urdf.xacro
+[0.059s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/urdf/robot_core.xacro
+[0.059s] -- Symlinking: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/launch/launch_sim.launch.py
+[0.067s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/launch/rsp.launch.py
+[0.068s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/ament_index/resource_index/package_run_dependencies/amr_sim
+[0.068s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/ament_index/resource_index/parent_prefix_path/amr_sim
+[0.068s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/environment/ament_prefix_path.sh
+[0.068s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/environment/ament_prefix_path.dsv
+[0.068s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/environment/path.sh
+[0.068s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/environment/path.dsv
+[0.068s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/local_setup.bash
+[0.068s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/local_setup.sh
+[0.069s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/local_setup.zsh
+[0.069s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/local_setup.dsv
+[0.069s] -- Symlinking: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/package.dsv
+[0.075s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/ament_index/resource_index/packages/amr_sim
+[0.075s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/cmake/amr_simConfig.cmake
+[0.075s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/cmake/amr_simConfig-version.cmake
+[0.075s] -- Up-to-date symlink: /home/harry/PRMS/amr_workspace/install/amr_sim/share/amr_sim/package.xml
+[0.077s] Invoked command in '/home/harry/PRMS/amr_workspace/build/amr_sim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/harry/PRMS/amr_workspace/build/amr_sim

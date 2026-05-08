@@ -1,0 +1,6 @@
+Invoking command in '/home/harry/PRMS/amr_workspace/build/amr_sim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/harry/PRMS/amr_workspace/src/amr_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/harry/PRMS/amr_workspace/install/amr_sim
+Invoked command in '/home/harry/PRMS/amr_workspace/build/amr_sim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/harry/PRMS/amr_workspace/src/amr_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/harry/PRMS/amr_workspace/install/amr_sim
+Invoking command in '/home/harry/PRMS/amr_workspace/build/amr_sim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/harry/PRMS/amr_workspace/build/amr_sim -- -j16 -l16
+Invoked command in '/home/harry/PRMS/amr_workspace/build/amr_sim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/harry/PRMS/amr_workspace/build/amr_sim -- -j16 -l16
+Invoking command in '/home/harry/PRMS/amr_workspace/build/amr_sim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/harry/PRMS/amr_workspace/build/amr_sim
+Invoked command in '/home/harry/PRMS/amr_workspace/build/amr_sim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/harry/PRMS/amr_workspace/build/amr_sim

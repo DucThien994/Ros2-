@@ -1,0 +1,1 @@
+/home/harry/PRMS/amr_workspace/build/amr_sim/ament_cmake_environment_hooks/local_setup.zsh
